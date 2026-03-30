@@ -31,3 +31,9 @@ dados = mapa(nome="Liz", idade=20)
 mostrar(tipo(numeros).__name__)
 mostrar(dados["nome"])
 ```
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [01-sintaxe.md](01-sintaxe.md)
+- ➡️ Proximo: [03-operadores.md](03-operadores.md)

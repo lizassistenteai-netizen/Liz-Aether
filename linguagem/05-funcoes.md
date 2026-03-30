@@ -38,3 +38,9 @@ fn contador(n):
 
 - `universal` -> `global`
 - `externo` -> `nonlocal`
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [04-fluxo-controle.md](04-fluxo-controle.md)
+- ➡️ Proximo: [06-modelos.md](06-modelos.md)

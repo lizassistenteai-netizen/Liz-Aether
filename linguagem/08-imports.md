@@ -29,3 +29,9 @@ Isso permite importar codigo escrito em Liz-Aether como modulo.
 ## Busca de modulos
 
 A busca usa `sys.path` e diretorio atual.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [07-excecoes.md](07-excecoes.md)
+- ➡️ Proximo: [09-builtins.md](09-builtins.md)

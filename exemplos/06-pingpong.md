@@ -15,3 +15,9 @@ Controles:
 - Jogador A: `W` / `S`
 - Jogador B: `Seta Cima` / `Seta Baixo`
 - Sair: `Q`
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [05-excecoes.md](05-excecoes.md)
+- ➡️ Proximo: [testes.md](../contribuicao/testes.md)

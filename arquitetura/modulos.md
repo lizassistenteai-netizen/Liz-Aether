@@ -19,3 +19,9 @@ Ao importar um modulo:
 ## Observacao
 
 No executavel, imports de bibliotecas Python dinamicas podem exigir `hidden-import` no build.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [runtime.md](runtime.md)
+- ➡️ Proximo: [README.md](../exemplos/README.md)

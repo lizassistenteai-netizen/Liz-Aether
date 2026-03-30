@@ -32,3 +32,9 @@
 2. Rode `--test` para validar base do interpretador.
 3. Confirme caminho absoluto do script `.la`.
 4. No executavel, inclua `hidden-import` quando necessario.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [repl-comandos.md](repl-comandos.md)
+- ➡️ Proximo: [limitacoes.md](limitacoes.md)

@@ -1,48 +1,27 @@
 ﻿# 01 - Instalacao e Ambiente
 
-Este guia prepara o ambiente para usar a linguagem Liz-Aether.
+Este guia e para usuario final, usando somente o executavel pronto.
 
-## Requisitos (usuario final)
+## Requisitos
 
 - Windows 10/11
-- PowerShell
+- Arquivo `LizAether.exe` pronto
 
-## Importante
+## Passo a passo
 
-Se voce vai distribuir e usar apenas o executavel pronto (`LizAether.exe`), nao precisa instalar Python na maquina do usuario final.
+1. Baixe ou copie `LizAether.exe` para uma pasta de sua escolha.
+2. Abra o arquivo `LizAether.exe` (duplo clique).
+3. Aguarde o terminal abrir com o prompt:
 
-Python e necessario apenas para desenvolvimento/manutencao do interpretador.
-
-## Estrutura atual do projeto
-
-- Interpretador fonte: `liz_aether.py`
-- Executavel principal: `dist/LizAether.exe`
-- Exemplos `.la`: raiz do projeto e pasta `exemplos/`
-
-## Opcao A - Uso direto com executavel
-
-1. Abra `dist/LizAether.exe`.
-2. Aguarde o banner do REPL.
-3. Digite `/ajuda` para listar comandos.
-
-## Opcao B - Uso com Python (somente desenvolvimento)
-
-### Requisitos de desenvolvimento
-
-- Python 3.8+ (recomendado 3.13 no projeto atual)
-
-1. Abra PowerShell na raiz do projeto.
-2. Execute:
-
-```powershell
-python liz_aether.py
+```text
+!comandos> C:\...>
 ```
 
-Se `python` nao estiver no PATH, use o caminho absoluto do Python instalado.
+4. Digite `/ajuda` para ver os comandos disponiveis.
 
-## Verificacao rapida
+## Primeiro teste
 
-No REPL, execute:
+No terminal, rode:
 
 ```text
 mostrar("Liz-Aether ok")
@@ -54,16 +33,28 @@ Saida esperada:
 Liz-Aether ok
 ```
 
-## Validacao automatica
+## Executar um arquivo .la
 
-Para executar os testes internos do interpretador:
+No terminal:
 
-```powershell
-python liz_aether.py --test
+```text
+run C:\caminho\seu_arquivo.la
 ```
 
-No executavel:
+Tambem funciona:
 
-```powershell
-.\dist\LizAether.exe --test
+```text
+executar C:\caminho\seu_arquivo.la
+rodar C:\caminho\seu_arquivo.la
+C:\caminho\seu_arquivo.la
 ```
+
+## Dica
+
+Use caminho absoluto para evitar erro de arquivo nao encontrado.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [SUMARIO.md](../SUMARIO.md)
+- ➡️ Proximo: [02-primeiro-programa.md](02-primeiro-programa.md)

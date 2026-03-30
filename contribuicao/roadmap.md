@@ -24,3 +24,9 @@
 2. Build de `LizAether.exe` reproduzivel.
 3. Documentacao atualizada (esta pasta).
 4. Pelo menos 3 exemplos `.la` validados em Windows.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [troubleshooting.md](troubleshooting.md)
+- ➡️ Proximo: fim

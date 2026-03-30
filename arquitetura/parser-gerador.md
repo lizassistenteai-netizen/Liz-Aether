@@ -23,3 +23,9 @@
 ## Validacao extra
 
 `LizAetherCompiler._validate_program()` bloqueia `escolha/caso` em runtime Python < 3.10.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [lexer.md](lexer.md)
+- ➡️ Proximo: [runtime.md](runtime.md)

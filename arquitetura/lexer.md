@@ -28,3 +28,9 @@ Inclui atribuicao composta, comparacao, shift e potencia:
 
 - Comentario `//` usa heuristica para evitar conflito com operador `//`.
 - Indentacao inconsistente gera `LexerError`.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [visao-geral.md](visao-geral.md)
+- ➡️ Proximo: [parser-gerador.md](parser-gerador.md)

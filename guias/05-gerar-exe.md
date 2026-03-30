@@ -44,3 +44,9 @@ run C:\...\script.la
 ```
 
 Ambas devem funcionar sem precisar fechar o terminal.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [04-execucao-de-arquivos.md](04-execucao-de-arquivos.md)
+- ➡️ Proximo: [01-sintaxe.md](../linguagem/01-sintaxe.md)

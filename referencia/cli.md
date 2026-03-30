@@ -34,3 +34,9 @@ LizAether.exe --mostrar-python --run arquivo.la
 ```powershell
 .\dist\LizAether.exe --test
 ```
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [mapa-palavras-chave.md](mapa-palavras-chave.md)
+- ➡️ Proximo: [repl-comandos.md](repl-comandos.md)

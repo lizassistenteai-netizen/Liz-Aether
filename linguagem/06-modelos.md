@@ -33,3 +33,9 @@ modelo Filho(Base):
 ## Observacao
 
 Expressoes dentro de f-strings passam pelo tradutor da linguagem (incluindo `eu` -> `self`).
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [05-funcoes.md](05-funcoes.md)
+- ➡️ Proximo: [07-excecoes.md](07-excecoes.md)

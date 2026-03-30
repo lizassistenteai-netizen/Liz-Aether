@@ -35,3 +35,9 @@ Comandos de terminal podem ser executados no REPL. Exemplos:
 
 - Normal: `!comandos> C:\pasta\atual> `
 - Bloco aberto: `... `
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [cli.md](cli.md)
+- ➡️ Proximo: [erros.md](erros.md)

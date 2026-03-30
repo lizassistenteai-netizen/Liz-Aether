@@ -24,3 +24,9 @@ Ou pela CLI:
 ```powershell
 .\dist\LizAether.exe C:\caminho\arquivo.la
 ```
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [modulos.md](../arquitetura/modulos.md)
+- ➡️ Proximo: [01-hello-world.md](01-hello-world.md)

@@ -37,3 +37,9 @@ O REPL e CLI mostram erros no formato:
 ```text
 [ErroNome] mensagem
 ```
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [06-modelos.md](06-modelos.md)
+- ➡️ Proximo: [08-imports.md](08-imports.md)

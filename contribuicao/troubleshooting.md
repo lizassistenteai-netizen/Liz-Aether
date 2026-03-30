@@ -49,3 +49,9 @@ O comportamento atual no executavel usa subprocesso para cada `run`. Se ocorrer 
 1. Confirme se teclas de inicio foram acionadas.
 2. Verifique cores/contraste do script.
 3. Teste com script minimo de turtle para validar ambiente grafico.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [testes.md](testes.md)
+- ➡️ Proximo: [roadmap.md](roadmap.md)

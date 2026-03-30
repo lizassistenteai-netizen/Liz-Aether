@@ -25,3 +25,9 @@
 ## Formatar erro
 
 `format_error()` mapeia excecoes para formato amigavel mostrado no REPL/CLI.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [parser-gerador.md](parser-gerador.md)
+- ➡️ Proximo: [modulos.md](modulos.md)

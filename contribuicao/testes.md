@@ -36,3 +36,9 @@ python -c "from pathlib import Path; from liz_aether import LizAetherCompiler; L
 ## 4) Teste de build do EXE
 
 Use o comando do guia `guias/05-gerar-exe.md`.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [06-pingpong.md](../exemplos/06-pingpong.md)
+- ➡️ Proximo: [troubleshooting.md](troubleshooting.md)

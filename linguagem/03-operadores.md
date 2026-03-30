@@ -39,3 +39,9 @@ mostrar(x // y)
 mostrar(x % y)
 mostrar(x nao em [1, 2, 3])
 ```
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [02-tipos.md](02-tipos.md)
+- ➡️ Proximo: [04-fluxo-controle.md](04-fluxo-controle.md)

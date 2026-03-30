@@ -46,3 +46,9 @@ Erros sao exibidos com alias amigavel:
 - `[ErroTipo]`
 - `[ErroValor]`
 - `[ErroDivisaoZero]`
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [02-primeiro-programa.md](02-primeiro-programa.md)
+- ➡️ Proximo: [04-execucao-de-arquivos.md](04-execucao-de-arquivos.md)

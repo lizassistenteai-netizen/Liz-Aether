@@ -51,3 +51,9 @@ Tabela oficial de traducao Liz-Aether -> Python.
 
 - `nao eh` -> `is not`
 - `nao em` -> `not in`
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [10-bibliotecas.md](../linguagem/10-bibliotecas.md)
+- ➡️ Proximo: [cli.md](cli.md)

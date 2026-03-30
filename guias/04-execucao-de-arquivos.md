@@ -49,3 +49,9 @@ Checklist:
 1. Caminho esta correto e absoluto.
 2. Extensao e `.la`.
 3. Arquivo existe no disco (`dir caminho`).
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [03-repl.md](03-repl.md)
+- ➡️ Proximo: [05-gerar-exe.md](05-gerar-exe.md)

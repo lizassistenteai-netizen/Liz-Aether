@@ -23,3 +23,9 @@ A linguagem nao implementa um AST semantico completo de alto nivel. Ela usa trad
 ## Consequencia pratica
 
 A maior parte da semantica e herdada do Python, mas com tokens, aliases e experiencia de uso em portugues.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [limitacoes.md](../referencia/limitacoes.md)
+- ➡️ Proximo: [lexer.md](lexer.md)

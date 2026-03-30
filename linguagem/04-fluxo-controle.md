@@ -36,3 +36,9 @@ para i em [1, 2, 3, 4]:
 - `caso`
 
 Se o runtime for Python abaixo de 3.10, o compilador retorna erro para `escolha/caso`.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [03-operadores.md](03-operadores.md)
+- ➡️ Proximo: [05-funcoes.md](05-funcoes.md)

@@ -27,3 +27,9 @@ Este documento lista limitacoes atuais da implementacao.
 - Package manager proprio da linguagem.
 - Compilacao para binario nativo de `.la`.
 - Linter/formatter dedicado da sintaxe Liz-Aether.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [erros.md](erros.md)
+- ➡️ Proximo: [visao-geral.md](../arquitetura/visao-geral.md)

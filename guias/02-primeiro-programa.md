@@ -46,3 +46,9 @@ python liz_aether.py --run C:\caminho\hello.la --mostrar-python
 ## Dica
 
 Use caminhos absolutos no Windows para evitar erro de arquivo nao encontrado.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: [01-instalacao.md](01-instalacao.md)
+- ➡️ Proximo: [03-repl.md](03-repl.md)

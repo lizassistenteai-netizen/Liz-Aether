@@ -19,11 +19,10 @@ Este pacote de documentacao foi escrito para ser publicado no GitHub e usado com
 
 ## Escopo desta versao
 
-- Runtime interno do projeto: Python 3.8+
 - Distribuicao principal para usuario final: `dist/LizAether.exe`
 - Linguagem alvo: arquivos `.la`
 - REPL interativo com comandos de terminal e execucao de scripts `.la`
-- Usuario final com `.exe` pronto: nao precisa instalar Python
+- Usuario final com `.exe` pronto: nao precisa instalar nada alem do proprio executavel
 
 ## Mapa rapido
 
@@ -37,3 +36,9 @@ Este pacote de documentacao foi escrito para ser publicado no GitHub e usado com
 ## Observacao importante
 
 Esta documentacao descreve o comportamento atual do codigo no repositorio. Sempre que o interpretador mudar, atualize os arquivos desta pasta para manter consistencia.
+
+---
+**Navegacao**
+
+- ⬅️ Anterior: inicio
+- ➡️ Proximo: [SUMARIO.md](SUMARIO.md)
